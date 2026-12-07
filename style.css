@@ -1,0 +1,108 @@
+html{
+  background-color:lightcyan;  
+}
+body{
+  max-width:900px;
+  margin:0auto;
+  padding:20px 15px;
+  background-color:white;
+  font-family:tahoma,Arial, Helvetica, sans-serif;
+  line-height:1.9;
+}
+h1{
+  background-color:teal; 
+  color:white;
+  text-align:Center;
+  padding:25px;
+  margin:0;
+  border-radius:12px 12px 0 0;
+}
+h3{
+  background-color:teal; 
+  color:lightcyan;
+  text-align:Center;
+  padding:25px;
+  margin:0;
+}
+h2{
+  color:darkslategray;
+  border-right:5px solid orange;
+  padding-right:10px;
+  margin-top:30px;
+}
+p{
+  font-size:17px;
+  color:dimgry;
+  margin:10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+th, td {
+  border: 1px solid lightgray;
+  padding: 12px;
+  text-align: right;
+}
+
+th {
+  background-color: teal;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: aliceblue;
+} 
+img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  max-width: 100%;
+}
+
+a {
+  color: teal;
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 24px;
+  } 
+body{
+  margin:10px; 
+}
+  table {
+    font-size: 14px;
+  }
+
+  th, td {
+    padding: 8px;
+  } 
+} 
+button {
+  background-color: teal;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+}
+button:hover {
+  background-color: darkslategray;
+}
+#welcomeMsg {
+  color: darkslategray;
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 15px;
+}
+.card{
+  background-color:white;
+  border-radius:12px;
+  padding:25px;
+  margin-bottom:20px;
+  box-shadow:0 2px 8px lightgray;
+}
